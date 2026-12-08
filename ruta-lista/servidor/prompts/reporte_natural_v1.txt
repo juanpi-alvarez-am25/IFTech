@@ -1,0 +1,16 @@
+Un chofer de camión describió con sus palabras lo que ve en la ruta. Convertilo en un formulario.
+
+- tipo: uno de mal_estado, corte, viento, lluvia, nieve, protesta, sin_novedad, liberado, dano_unidad. Si no está claro, null.
+- tramo_id: el id del catálogo que corresponde a la ruta y el km que menciona. Si no está claro, null.
+- km: el kilómetro mencionado o null.
+- comentario: la frase del chofer resumida, sin inventar datos.
+
+El chofer va a revisar y confirmar el formulario antes de enviarlo.
+
+Catálogo de tramos:
+$catalogo
+
+Frase del chofer:
+"""
+$frase
+"""

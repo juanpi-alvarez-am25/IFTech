@@ -1,0 +1,13 @@
+{
+  "id": "rep-0009",
+  "chofer_id": "ch-ana",
+  "tramo": "tramo-rp7-acceso-a",
+  "tipo": "dano_unidad",
+  "km": 40,
+  "fecha": "2026-12-09T10:05:00-03:00",
+  "comentario": "Frena largo y hace ruido adelante",
+  "foto": "datos/fotos/u12-freno.jpg",
+  "unidad": "U-12",
+  "evento_id": null,
+  "texto_original": null
+}

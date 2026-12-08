@@ -1,0 +1,15 @@
+{
+  "id": "r-0014",
+  "unidad": "U-12",
+  "origen": "taller",
+  "fecha": "2026-10-02",
+  "texto_original": "cambio pastillas tren delantero, discos al limite",
+  "componente": "frenos",
+  "componente_origen": "ia",
+  "naturaleza": "falla",
+  "resumen": "Cambio de pastillas delanteras; discos al límite",
+  "estado": "cerrado",
+  "foto": null,
+  "chofer_id": null,
+  "referencia": null
+}

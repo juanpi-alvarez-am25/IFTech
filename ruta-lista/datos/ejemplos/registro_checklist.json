@@ -1,0 +1,15 @@
+{
+  "id": "r-0021",
+  "unidad": "U-12",
+  "origen": "checklist",
+  "fecha": "2026-12-09",
+  "texto_original": "Faltante en checklist: matafuego",
+  "componente": "equipamiento_seguridad",
+  "componente_origen": "manual",
+  "naturaleza": "falla",
+  "resumen": "Falta matafuego",
+  "estado": "abierto",
+  "foto": null,
+  "chofer_id": "ch-ana",
+  "referencia": "chk-0005"
+}

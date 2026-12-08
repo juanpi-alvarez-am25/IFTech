@@ -1,0 +1,13 @@
+{
+  "id": "rep-0007",
+  "chofer_id": "ch-beto",
+  "tramo": "tramo-rp7-acceso-a",
+  "tipo": "corte",
+  "km": 41.5,
+  "fecha": "2026-12-09T09:12:00-03:00",
+  "comentario": "Piquete, no dejan pasar camiones",
+  "foto": null,
+  "unidad": null,
+  "evento_id": "ev-0003",
+  "texto_original": "Piquete en la 7 a la altura del km 41, no se pasa"
+}

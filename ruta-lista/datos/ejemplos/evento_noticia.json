@@ -1,0 +1,21 @@
+{
+  "id": "ev-0001",
+  "tramo": "tramo-rp7-anelo",
+  "km": 22,
+  "tipo": "mal_estado",
+  "clase": "estructural",
+  "origen": "noticia",
+  "estado": "confirmado",
+  "confirmaciones": [],
+  "liberaciones": [],
+  "reportes": [],
+  "fecha_evento": "2026-11-25T00:00:00-03:00",
+  "vence": "2026-12-25T00:00:00-03:00",
+  "url_fuente": "https://www.rionegro.com.ar/ejemplo-nota-rp7",
+  "fecha_publicacion": "2026-11-25T08:30:00-03:00",
+  "cita_textual": "el tramo de ripio entre el kilómetro 20 y 25 presenta pozos profundos",
+  "foto": null,
+  "validado": true,
+  "revisado_por": "ch-julieta",
+  "motivo_cierre": null
+}

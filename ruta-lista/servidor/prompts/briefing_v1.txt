@@ -1,0 +1,12 @@
+Escribí para un chofer de camión un resumen de exactamente 3 líneas cortas sobre lo que le espera antes de entrar al acceso.
+
+Reglas:
+- Usá solo los datos de abajo. No agregues eventos, kilómetros ni horarios que no estén.
+- Cada evento que menciones va citado con su id entre corchetes, por ejemplo [rep-5] o [ev-001].
+- Línea 1: estado del tramo y por qué. Línea 2: qué tan actual es el dato. Línea 3: qué ruta conviene y cuánto tiempo extra cuesta.
+
+Tramo: $tramo
+Antigüedad del dato: $antiguedad
+Eventos vigentes:
+$eventos
+Ruta recomendada: $ruta

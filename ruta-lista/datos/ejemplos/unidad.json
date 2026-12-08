@@ -1,0 +1,13 @@
+{
+  "id": "U-12",
+  "patente": "AB123CD",
+  "descripcion": "Camioneta 4x4 Hilux — interno 12",
+  "km_actual": 182000,
+  "km_ultimo_servicio": 165000,
+  "fecha_ultimo_servicio": "2026-08-20",
+  "km_por_dia": 160,
+  "documentos": [
+    { "tipo": "vtv", "vence": "2026-12-20", "detalle": null },
+    { "tipo": "seguro", "vence": "2027-03-01", "detalle": "Póliza 44-1234" }
+  ]
+}

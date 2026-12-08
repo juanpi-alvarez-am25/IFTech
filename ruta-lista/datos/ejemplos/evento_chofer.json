@@ -1,0 +1,21 @@
+{
+  "id": "ev-0003",
+  "tramo": "tramo-rp7-acceso-a",
+  "km": 41,
+  "tipo": "corte",
+  "clase": "coyuntural",
+  "origen": "chofer",
+  "estado": "confirmado",
+  "confirmaciones": ["ch-ana", "ch-beto"],
+  "liberaciones": [],
+  "reportes": ["rep-0006", "rep-0007"],
+  "fecha_evento": "2026-12-09T09:05:00-03:00",
+  "vence": "2026-12-10T09:12:00-03:00",
+  "url_fuente": null,
+  "fecha_publicacion": null,
+  "cita_textual": null,
+  "foto": null,
+  "validado": false,
+  "revisado_por": null,
+  "motivo_cierre": null
+}

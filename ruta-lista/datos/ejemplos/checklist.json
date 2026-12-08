@@ -1,0 +1,16 @@
+{
+  "id": "chk-0005",
+  "unidad": "U-12",
+  "chofer_id": "ch-ana",
+  "fecha": "2026-12-09T07:30:00-03:00",
+  "items": {
+    "rueda_auxilio": true,
+    "gato": true,
+    "llave_ruedas": true,
+    "botiquin": true,
+    "matafuego": false,
+    "documentacion": true,
+    "repuestos_basicos": true
+  },
+  "observaciones": "El matafuego quedó en la base"
+}

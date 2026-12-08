@@ -1,0 +1,101 @@
+{
+  "contrato": "v1",
+  "version": 14,
+  "generado": "2026-12-09T09:15:00-03:00",
+  "eventos": [
+    {
+      "id": "ev-0001",
+      "tramo": "tramo-rp7-anelo",
+      "km": 22,
+      "tipo": "mal_estado",
+      "clase": "estructural",
+      "origen": "noticia",
+      "estado": "confirmado",
+      "confirmaciones": [],
+      "liberaciones": [],
+      "reportes": [],
+      "fecha_evento": "2026-11-25T00:00:00-03:00",
+      "vence": "2026-12-25T00:00:00-03:00",
+      "url_fuente": "https://www.rionegro.com.ar/ejemplo-nota-rp7",
+      "fecha_publicacion": "2026-11-25T08:30:00-03:00",
+      "cita_textual": "el tramo de ripio entre el kilómetro 20 y 25 presenta pozos profundos",
+      "foto": null,
+      "validado": true,
+      "revisado_por": "ch-julieta",
+      "motivo_cierre": null
+    },
+    {
+      "id": "ev-0002",
+      "tramo": "tramo-rp7-acceso-a",
+      "km": 40,
+      "tipo": "protesta",
+      "clase": "coyuntural",
+      "origen": "noticia",
+      "estado": "vencido",
+      "confirmaciones": [],
+      "liberaciones": [],
+      "reportes": [],
+      "fecha_evento": "2026-08-14T06:00:00-03:00",
+      "vence": "2026-08-15T06:00:00-03:00",
+      "url_fuente": "https://www.lmneuquen.com/ejemplo-corte-rp7",
+      "fecha_publicacion": "2026-08-14T09:10:00-03:00",
+      "cita_textual": "trabajadores desocupados cortaron la Ruta 7 a la altura del acceso a la locación",
+      "foto": null,
+      "validado": true,
+      "revisado_por": "ch-julieta",
+      "motivo_cierre": null
+    },
+    {
+      "id": "ev-0003",
+      "tramo": "tramo-rp7-acceso-a",
+      "km": 41,
+      "tipo": "corte",
+      "clase": "coyuntural",
+      "origen": "chofer",
+      "estado": "confirmado",
+      "confirmaciones": [
+        "ch-ana",
+        "ch-beto"
+      ],
+      "liberaciones": [],
+      "reportes": [
+        "rep-0006",
+        "rep-0007"
+      ],
+      "fecha_evento": "2026-12-09T09:05:00-03:00",
+      "vence": "2026-12-10T09:12:00-03:00",
+      "url_fuente": null,
+      "fecha_publicacion": null,
+      "cita_textual": null,
+      "foto": null,
+      "validado": false,
+      "revisado_por": null,
+      "motivo_cierre": null
+    },
+    {
+      "id": "ev-0004",
+      "tramo": "tramo-rn22-anelo",
+      "km": null,
+      "tipo": "viento",
+      "clase": "coyuntural",
+      "origen": "chofer",
+      "estado": "pendiente",
+      "confirmaciones": [
+        "ch-carla"
+      ],
+      "liberaciones": [],
+      "reportes": [
+        "rep-0008"
+      ],
+      "fecha_evento": "2026-12-09T08:40:00-03:00",
+      "vence": "2026-12-09T20:40:00-03:00",
+      "url_fuente": null,
+      "fecha_publicacion": null,
+      "cita_textual": null,
+      "foto": null,
+      "validado": false,
+      "revisado_por": null,
+      "motivo_cierre": null
+    }
+  ]
+}

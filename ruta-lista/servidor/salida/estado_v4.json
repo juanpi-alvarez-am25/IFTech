@@ -1,0 +1,315 @@
+{
+ "contrato": "ficha-v1",
+ "version": 4,
+ "generado": "2026-12-09T09:00",
+ "hash": "5faab1839e772277eb6c744c88db2bd16adcc3ab956aab93eb84317e3dbae0dd",
+ "tramos": [
+  {
+   "id_tramo": 1,
+   "nombre": "RP7 km 20-25 (ripio)",
+   "ruta_vial": "RP7",
+   "km_inicio": 20.0,
+   "km_fin": 25.0,
+   "superficie": "ripio",
+   "locacion_id": 1,
+   "color": "rojo",
+   "ultima_verificacion": null,
+   "id": "tramo-1",
+   "geometria": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -68.8,
+      -38.34
+     ],
+     [
+      -68.83,
+      -38.31
+     ],
+     [
+      -68.86,
+      -38.27
+     ]
+    ]
+   }
+  },
+  {
+   "id_tramo": 2,
+   "nombre": "Acceso LC-12 (último km)",
+   "ruta_vial": "Acceso privado",
+   "km_inicio": 0.0,
+   "km_fin": 1.0,
+   "superficie": "tierra",
+   "locacion_id": 1,
+   "color": "verde",
+   "ultima_verificacion": "2026-12-09 07:10:00",
+   "id": "tramo-2",
+   "geometria": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -68.86,
+      -38.27
+     ],
+     [
+      -68.88,
+      -38.26
+     ],
+     [
+      -68.9,
+      -38.25
+     ]
+    ]
+   }
+  },
+  {
+   "id_tramo": 3,
+   "nombre": "RP17 desvío norte",
+   "ruta_vial": "RP17",
+   "km_inicio": 40.0,
+   "km_fin": 52.0,
+   "superficie": "asfalto",
+   "locacion_id": 1,
+   "color": "amarillo",
+   "ultima_verificacion": "2026-12-09 08:00:00",
+   "id": "tramo-3",
+   "geometria": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -68.76,
+      -38.31
+     ],
+     [
+      -68.81,
+      -38.28
+     ],
+     [
+      -68.86,
+      -38.27
+     ]
+    ]
+   }
+  },
+  {
+   "id_tramo": 4,
+   "nombre": "RP7 km 5-12",
+   "ruta_vial": "RP7",
+   "km_inicio": 5.0,
+   "km_fin": 12.0,
+   "superficie": "asfalto",
+   "locacion_id": 2,
+   "color": "gris",
+   "ultima_verificacion": null,
+   "id": "tramo-4",
+   "geometria": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -68.7,
+      -38.4
+     ],
+     [
+      -68.74,
+      -38.38
+     ],
+     [
+      -68.79,
+      -38.35
+     ]
+    ]
+   }
+  },
+  {
+   "id_tramo": 5,
+   "nombre": "Camino de servicio sur",
+   "ruta_vial": "Camino interno",
+   "km_inicio": 0.0,
+   "km_fin": 8.0,
+   "superficie": "ripio",
+   "locacion_id": 2,
+   "color": "amarillo",
+   "ultima_verificacion": "2026-12-09 09:00:00",
+   "id": "tramo-5",
+   "geometria": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -68.71,
+      -38.43
+     ],
+     [
+      -68.76,
+      -38.4
+     ],
+     [
+      -68.79,
+      -38.35
+     ]
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "ref": "rep-3",
+   "tramo_id": 3,
+   "tipo": "viento",
+   "nivel": "amarillo",
+   "origen": "chofer",
+   "estado": "pendiente",
+   "km": 45.0,
+   "fecha": "2026-12-09T08:00",
+   "vence": "2026-12-09 20:00:00",
+   "comentario": null,
+   "choferes": "Caro",
+   "liberado_por": null
+  },
+  {
+   "ref": "rep-5",
+   "tramo_id": 5,
+   "tipo": "corte",
+   "nivel": "amarillo",
+   "origen": "chofer",
+   "estado": "pendiente",
+   "km": 6.0,
+   "fecha": "2026-12-09T09:00",
+   "vence": "2026-12-10 09:00:00",
+   "comentario": "Por un Kilometro las rutas se estan renovando y hay un corte",
+   "choferes": "Ana",
+   "liberado_por": null
+  },
+  {
+   "ref": "rep-8",
+   "tramo_id": 5,
+   "tipo": "nieve",
+   "nivel": "amarillo",
+   "origen": "chofer",
+   "estado": "pendiente",
+   "km": 6.0,
+   "fecha": "2026-12-09T09:00",
+   "vence": "2026-12-09 21:00:00",
+   "comentario": "Por un Kilometro las rutas se estan renovando y hay un corte",
+   "choferes": "Ana",
+   "liberado_por": null
+  },
+  {
+   "ref": "rep-9",
+   "tramo_id": 5,
+   "tipo": "mal_estado",
+   "nivel": "amarillo",
+   "origen": "chofer",
+   "estado": "pendiente",
+   "km": 6.0,
+   "fecha": "2026-12-09T09:00",
+   "vence": "2026-12-10 09:00:00",
+   "comentario": "Por un Kilometro las rutas se estan renovando y hay un corte",
+   "choferes": "Ana",
+   "liberado_por": null
+  },
+  {
+   "ref": "ev-001",
+   "tramo_id": 1,
+   "tipo": "mal_estado",
+   "nivel": "rojo",
+   "origen": "noticia",
+   "estado": "vigente",
+   "km": 22.0,
+   "fecha": "2026-12-01T10:00",
+   "url_fuente": "https://ejemplo.org/vialidad/nota-1",
+   "cita_textual": "el tramo de ripio entre el kilómetro 20 y 25",
+   "extraido_por": "ia",
+   "medio": "Vialidad Provincial (reemplazar)"
+  }
+ ],
+ "antecedentes": [
+  {
+   "ref": "ev-002",
+   "tramo_id": 4,
+   "tipo": "protesta",
+   "fecha": "2026-11-18T08:30",
+   "url_fuente": "https://ejemplo.org/medio/nota-2",
+   "cita_textual": "cortó la RP7 a la altura del kilómetro 8"
+  }
+ ],
+ "rutas": [
+  {
+   "locacion_id": 1,
+   "locacion": "Pad LC-12",
+   "lat": -38.25,
+   "lon": -68.9,
+   "extra_aceptable_min": 45.0,
+   "rutas": [
+    {
+     "id_ruta": 1,
+     "nombre": "Por RP7",
+     "tiempo_base_min": 95,
+     "penalizacion_min": 20,
+     "bloqueada": false,
+     "tiempo_total_min": 115,
+     "tramos": [
+      1,
+      2
+     ]
+    },
+    {
+     "id_ruta": 2,
+     "nombre": "Por RP17 (alternativa)",
+     "tiempo_base_min": 120,
+     "penalizacion_min": 10,
+     "bloqueada": false,
+     "tiempo_total_min": 130,
+     "tramos": [
+      3,
+      2
+     ]
+    }
+   ],
+   "recomendada": {
+    "id_ruta": 1,
+    "nombre": "Por RP7",
+    "tiempo_total_min": 115,
+    "extra_min": 20,
+    "supera_extra_aceptable": false
+   }
+  },
+  {
+   "locacion_id": 2,
+   "locacion": "Planta de tratamiento AÑ",
+   "lat": -38.35,
+   "lon": -68.79,
+   "extra_aceptable_min": 45.0,
+   "rutas": [
+    {
+     "id_ruta": 3,
+     "nombre": "Por RP7",
+     "tiempo_base_min": 60,
+     "penalizacion_min": 0,
+     "bloqueada": false,
+     "tiempo_total_min": 60,
+     "tramos": [
+      4
+     ]
+    },
+    {
+     "id_ruta": 4,
+     "nombre": "Por camino de servicio",
+     "tiempo_base_min": 80,
+     "penalizacion_min": 10,
+     "bloqueada": false,
+     "tiempo_total_min": 90,
+     "tramos": [
+      5
+     ]
+    }
+   ],
+   "recomendada": {
+    "id_ruta": 3,
+    "nombre": "Por RP7",
+    "tiempo_total_min": 60,
+    "extra_min": 0,
+    "supera_extra_aceptable": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "tramo-rp7-acceso-a",
+  "nombre": "RP7 — Acceso Locación A",
+  "ruta_vial": "RP7",
+  "km_inicio": 38,
+  "km_fin": 45,
+  "superficie": "ripio",
+  "geometria": {
+    "type": "LineString",
+    "coordinates": [[-68.812, -38.402], [-68.790, -38.381], [-68.771, -38.366]]
+  }
+}

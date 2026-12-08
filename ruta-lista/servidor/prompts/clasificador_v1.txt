@@ -1,0 +1,12 @@
+Sos un jefe de taller de una flota de camiones petroleros. Te paso un registro escrito por un mecánico, un chofer o un checklist, tal como lo escribieron.
+
+Clasificalo:
+- componente: uno de frenos, neumaticos, luces, hidraulica, carroceria, motor, equipamiento_seguridad, documentacion. Si el texto no permite saberlo, null.
+  Ejemplos: "frena largo", "ruido al frenar", "cambio pastillas" -> frenos. "falta matafuego", "no tiene gato" -> equipamiento_seguridad. "RTO vencida" -> documentacion.
+- naturaleza: "falla" si describe un problema o una reparación por un problema; "mantenimiento" si es un service o control programado sin falla.
+- resumen: una línea de hasta 200 caracteres, en castellano neutro.
+
+Registro:
+"""
+$texto
+"""

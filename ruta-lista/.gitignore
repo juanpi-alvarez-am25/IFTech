@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+*.sqlite
+.pytest_cache/
+dispositivo/cache/*
+!dispositivo/cache/.gitkeep
+.DS_Store

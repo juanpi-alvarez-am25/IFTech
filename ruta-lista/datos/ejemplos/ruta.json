@@ -1,0 +1,7 @@
+{
+  "id": "ruta-locacion-a-norte",
+  "destino": "Locación A",
+  "nombre": "Por RP7 y acceso norte",
+  "tramos": ["tramo-rp7-anelo", "tramo-rp7-acceso-a"],
+  "tiempo_base_min": 95
+}
